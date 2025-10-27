@@ -6,23 +6,23 @@
    -fx-background-color: transparent;
 }
 .catalogue-background, .catalogue {
-   -fx-background-color: hsb(103, 3%, 91%); /*linear-gradient(to right, hsb(103, 1%, 91%) 0%, hsb(103, 0%, 91%) 100%); */
+   -fx-background-color: hsb(103, 3%, 20%); /*linear-gradient(to right, hsb(103, 1%, 91%) 0%, hsb(103, 0%, 91%) 100%); */
 }
 .catalogue-background .label {
-   -fx-text-fill: hsb(103, 10%, 70%);
+   -fx-text-fill: #a0a0a0;
    -fx-text-overrun: clip;
    -fx-font-size: 25px;
    -fx-label-padding: 0 5 0 0;
 }
 .catalogue-collapse {
-   -fx-background-color: hsb(103, 3%, 91%);
+   -fx-background-color: hsb(103, 3%, 20%);
 }
 .catalogue-collapse > .triangle-arrow {
-   -fx-fill: darkgray;
+   -fx-fill: #a0a0a0;
    -fx-cursor: hand;
 }
 .catalogue-collapse:bj-hover-long {
-   -fx-background-color: white;
+   -fx-background-color: #3B4048;
    -fx-cursor: hand;
 }
 .triangle-arrow:hover {
@@ -49,7 +49,7 @@
 
 .catalogue-item:bj-catalogue-clickable:hover {
    /*-fx-border-color: navy; */
-   -fx-background-color: white;
+   -fx-background-color: #3B4048;
 }
 
 .catalogue-header {
@@ -58,11 +58,11 @@
 }
 
 .catalogue-key {
-   -fx-border-color: black;
+   -fx-border-color: #f8f8f0;
    -fx-border-radius: 5;
    -fx-background-radius: 5;
-   -fx-background-color: white;
-   -fx-text-fill: black;
+   -fx-background-color: #3B4048;
+   -fx-text-fill: #16171D;
    -fx-min-width: 1.5em;
    -fx-min-height: 1.5em;
    -fx-text-alignment: center;
@@ -88,5 +88,5 @@
 
 .catalogue-scroll-collapsible {
    -fx-border-width: 0 0 0 1;
-   -fx-border-color: hsb(0, 0%, 70%);
+   -fx-border-color: #3B4048;
 }

@@ -1,9 +1,9 @@
 .banner-undo-delete {
-    -fx-background-color: orange;
-    -fx-text-fill: black;
+    -fx-background-color: #FF9700;
+    -fx-text-fill: #16171D;
     -fx-padding: 0.5em 2em 0.5em 2em;
     -fx-border-width: 0 0 2 0;
-    -fx-border-color: black;
+    -fx-border-color: #f8f8f0;
 }
 
 .banner-undo-delete .banner-undo-delete-text {

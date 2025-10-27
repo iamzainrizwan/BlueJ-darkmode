@@ -1,73 +1,73 @@
 .token-keyword1 {
-    -fx-fill: #660033;
+    -fx-fill: #FF3F4F;
 }
 .token-keyword2 {
-    -fx-fill: #cc0000;
+    -fx-fill: #FF3F4F;
 }
 .token-keyword3 {
-    -fx-fill: #006699;
+    -fx-fill: #19D1E5;
 }
 
 .token-comment-normal {
-    -fx-fill: #999999;
+    -fx-fill: #ABABAB;
 }
 .token-comment-javadoc {
-    -fx-fill: #000099;
+    -fx-fill: #19D1E5;
 }
 .token-comment-special {
-    -fx-fill: #ee00bb;
+    -fx-fill: #FF3F4F;
 }
 
 .token-primitive {
-    -fx-fill: #cc0000;
+    -fx-fill: #FF3F4F;
 }
 .token-string-literal {
-    -fx-fill: #006600;
+    -fx-fill: #FFD945;
 }
 .token-label {
-    -fx-fill: #999999;
+    -fx-fill: #ABABAB;
 }
 .token-invalid {
-    -fx-fill: #ff3300;
+    -fx-fill: #c24038;
 }
 /* Default text colour */
 .token-default {
-    -fx-fill: #000000;
+    -fx-fill: #f8f8f0;
 }
 
 .scope-colors {
-    -bj-background-color: white;
+    -bj-background-color: #16171D;
 
-    -bj-class-color: rgb(225, 248, 225);
-    -bj-class-outer-color: rgb(188, 218, 188);
-    -bj-class-inner-color: rgb(210, 230, 210);
+    -bj-class-color: #234D33;
+    -bj-class-outer-color: #1A3A26;
+    -bj-class-inner-color: #204A2F;
 
-    -bj-method-color: rgb(250, 250, 180);
-    -bj-method-outer-color: rgb(215, 215, 205);
+    -bj-method-color: #3D3D1A;
+    -bj-method-outer-color: #2B2B14;
 
-    -bj-selection-color: rgb(233, 233, 248);
-    -bj-selection-outer-color: rgb(188, 188, 210);
+    -bj-selection-color: #2D2D4D;
+    -bj-selection-outer-color: #1A1A33;
 
-    -bj-iteration-color: rgb(248, 233, 248);
-    -bj-iteration-outer-color: rgb(210, 177, 210);
+    -bj-iteration-color: #4D2D4D;
+    -bj-iteration-outer-color: #331A33;
 
-    -bj-breakpoint-overlay-color: rgba(200, 20, 20, 0.6);
-    -bj-step-overlay-color: rgba(20, 140, 20, 0.6);
+    -bj-breakpoint-overlay-color: rgba(200, 20, 20, 0.8);
+    -bj-step-overlay-color: rgba(129, 249, 0, 0.8);
 }
 
 .moe-step-mark-icon {
-    -fx-fill: rgb(20, 140, 20);
-    -fx-stroke: white;
+    -fx-fill: #81F900;
+    -fx-stroke: #f8f8f0;
 }
 
 .moe-editor-pane {
-    -fx-background-color: white;
-    -fx-highlight-fill: hsb(211, 50%, 90%);
+    -fx-background-color: #16171D;
+    -fx-highlight-fill: #314365;
 }
 
 .moe-find-result {
-    -rtfx-background-color: hsb(211, 20%, 99%);
+    -rtfx-background-color: #314365;
 }
 .moe-editor-pane .caret {
-   -fx-stroke: rgb(255, 0, 100);
-}#
+   -fx-stroke: #f8f8f0;
+}
